@@ -1,0 +1,7 @@
+asyncpg
+websockets
+python-dotenv
+httpx
+fastapi
+uvicorn
+pydantic
